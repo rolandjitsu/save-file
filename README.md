@@ -5,6 +5,7 @@
 [![npm](https://img.shields.io/npm/v/save-as-file.svg?style=flat-square)](https://www.npmjs.com/package/save-as-file)
 [![CI](https://img.shields.io/github/actions/workflow/status/rolandjitsu/save-file/ci.yml?branch=master&label=ci&style=flat-square)](https://github.com/rolandjitsu/save-file/actions/workflows/ci.yml)
 [![Coveralls Github Branch](https://img.shields.io/coveralls/github/rolandjitsu/save-file/master?style=flat-square)](https://coveralls.io/github/rolandjitsu/save-file?branch=master)
+[![Barnacle](https://api.barnacleci.dev/badge/rolandjitsu/save-file.svg?style=flat-square)](https://app.barnacleci.dev/rolandjitsu/save-file)
 
 # Table of Contents
 
